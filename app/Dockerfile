@@ -47,7 +47,7 @@ RUN npm run build
 # Patching model: security updates arrive by advancing this digest (Dependabot
 # `docker`, weekly, revises tag and digest together), not by mutating packages
 # at build time.
-FROM nginx:alpine-slim@sha256:3b171d7224b669faa3cc2137fea0a65301791df1ec1f271ebd2a2b7461f7fade
+FROM nginx:alpine-slim@sha256:c293b28729906d97fa5302fce3bd79bd27a3ea9a5d9604e21c6ff0ebf14549fc
 
 # Copy compiled static assets from builder stage
 COPY --from=builder /app/dist /usr/share/nginx/html
